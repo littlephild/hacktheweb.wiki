@@ -52,3 +52,7 @@ An HTML element is defined by a start tag, some content, and an end tag:
 ```<br>```| none | none
 
 > *Note:* Some HTML elements have no content (like the ```<br>``` element). These elements are called empty elements. Empty elements do not have an end tag!
+
+## Video References
+[Introduction to HTML!](https://www.youtube.com/watch?v=9p-YLfGWC68)
+[Structure of an HTML Page!](https://www.youtube.com/watch?v=90kC1YLNF3U)
